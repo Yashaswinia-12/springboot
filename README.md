@@ -21,5 +21,4 @@ A Java-based Spring Boot project demonstrating Spring IoC container, dependency 
 2. Open the project in IntelliJ IDEA.
 3. Run `SpringbootApplication.java`.
 
-## Author
-Yashaswini A
+
